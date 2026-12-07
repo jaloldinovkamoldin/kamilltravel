@@ -1,0 +1,468 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AVIA TRAVEL - dunyo bo'ylab sayohat va aviachipta bron qilish">
+  <title>AVIA TRAVEL | Sayohat olamiga xush kelibsiz</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <nav class="navbar">
+    <a href="#" class="logo">✈ kamill<span>TRAVEL</span></a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Bosh sahifa</a></li>
+      <li><a href="#packages">Sayohat paketlari</a></li>
+      <li><a href="#about">Biz haqimizda</a></li>
+      <li><a href="#contact">Aloqa</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="theme-btn" id="themeToggle" aria-label="Rang rejimini almashtirish">🌙</button>
+      <button class="login-btn" id="openRegister">Kirish / Ro‘yxatdan o‘tish</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO / CAROUSEL -->
+  <section class="hero" id="home">
+    <div class="slides">
+      <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=1800')">
+        <div class="hero-content">
+          <span class="eyebrow">DUNYONI BIZ BILAN KASHF ETING</span>
+          <h1>Orzuyingizdagi sayohat <span>shu yerdan boshlanadi!</span></h1>
+          <p>Eng go‘zal davlatlar, qulay aviachiptalar va unutilmas sayohatlar.</p>
+          <a href="#packages" class="primary-btn">Sayohatlarni ko‘rish →</a>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1800')">
+        <div class="hero-content">
+          <span class="eyebrow">BALI SIZNI KUTMOQDA</span>
+          <h1>Har bir sayohat — <span>yangi bir hikoya!</span></h1>
+          <p>Tabiat, dengiz va ajoyib taassurotlar olamiga sayohat qiling.</p>
+          <a href="#packages" class="primary-btn">Paketlarni tanlash →</a>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1800')">
+        <div class="hero-content">
+          <span class="eyebrow">PREMIUM SAYOHATLAR</span>
+          <h1>Dunyoning eng go‘zal <span>manzillari siz uchun!</span></h1>
+          <p>O‘zingizga mos sayohat paketini tanlang va buyurtma bering.</p>
+          <a href="#packages" class="primary-btn">Hozir boshlash →</a>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-arrow prev" id="prevSlide">❮</button>
+    <button class="carousel-arrow next" id="nextSlide">❯</button>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <!-- SEARCH -->
+  <section class="search-section">
+    <div class="search-box">
+      <div class="search-field">
+        <label>Qayerga sayohat qilmoqchisiz?</label>
+        <select id="destinationSearch">
+          <option value="">Barcha davlatlar</option>
+          <option value="Maldiv">Maldiv</option>
+          <option value="Bali">Bali</option>
+          <option value="Tailand">Tailand</option>
+          <option value="Turkiya">Turkiya</option>
+          <option value="Dubai">Dubai</option>
+          <option value="Misr">Misr</option>
+          <option value="Shvetsariya">Shvetsariya</option>
+          <option value="Italiya">Italiya</option>
+          <option value="Fransiya">Fransiya</option>
+          <option value="Yaponiya">Yaponiya</option>
+          <option value="Gretsiya">Gretsiya</option>
+          <option value="Ispaniya">Ispaniya</option>
+          <option value="Singapur">Singapur</option>
+          <option value="Avstriya">Avstriya</option>
+        </select>
+      </div>
+
+      <div class="search-field">
+        <label>Sayohat sanasi</label>
+        <input type="date" id="travelDate">
+      </div>
+
+      <div class="search-field">
+        <label>Sayohatchilar soni</label>
+        <select id="travelPeople">
+          <option value="1">1 kishi</option>
+          <option value="2" selected>2 kishi</option>
+          <option value="3">3 kishi</option>
+          <option value="4">4 kishi</option>
+          <option value="5">5 kishi</option>
+        </select>
+      </div>
+
+      <button class="search-btn" id="searchButton">Qidirish</button>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="packages section" id="packages">
+    <div class="section-heading">
+      <span class="eyebrow">SIZ UCHUN ENG YAXSHILARI</span>
+      <h2>Ommabop sayohat paketlari</h2>
+      <p>Dunyoning eng ajoyib joylarini biz bilan kashf eting.</p>
+    </div>
+
+    <div class="package-grid" id="packageGrid">
+      
+<!-- FRANSIYA -->
+<article class="package-card" data-country="Fransiya">
+  <div class="package-image">
+    <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800"
+    alt="Fransiya Parij shahri" loading="lazy">
+  </div>
+  <div class="package-info">
+    <span class="location">📍 Yevropa</span>
+    <h3>🇫🇷 Fransiya</h3>
+    <p>Parij shahridagi mashhur Eyfel minorasi, Luvr muzeyi, romantik ko‘chalar va fransuz taomlarini kashf eting.</p>
+    <div class="package-details">
+      <span>☀ 7 kun</span><span>✈ Aviachipta</span>
+    </div>
+    <div class="package-bottom">
+      <div><small>Bir kishiga</small><strong>$1,250</strong></div>
+      <button class="order-btn" data-country="Fransiya">Buyurtma</button>
+    </div>
+  </div>
+</article>
+
+<!-- YAPONIYA -->
+<article class="package-card" data-country="Yaponiya">
+  <div class="package-image">
+    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800"
+    alt="Yaponiya Kioto" loading="lazy">
+  </div>
+  <div class="package-info">
+    <span class="location">📍 Osiyo</span>
+    <h3>🇯🇵 Yaponiya</h3>
+    <p>Tokio, Kioto, sakura gullari, qadimiy ibodatxonalar va zamonaviy texnologiyalar bilan tanishing.</p>
+    <div class="package-details">
+      <span>☀ 8 kun</span><span>✈ Aviachipta</span>
+    </div>
+    <div class="package-bottom">
+      <div><small>Bir kishiga</small><strong>$1,600</strong></div>
+      <button class="order-btn" data-country="Yaponiya">Buyurtma</button>
+    </div>
+  </div>
+</article>
+
+<!-- GRETSIYA -->
+<article class="package-card" data-country="Gretsiya">
+  <div class="package-image">
+    <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800"
+    alt="Gretsiya Santorini oroli" loading="lazy">
+  </div>
+  <div class="package-info">
+    <span class="location">📍 Yevropa</span>
+    <h3>🇬🇷 Gretsiya</h3>
+    <p>Santorini orolining moviy dengizi, oq uylar, go‘zal plyajlar va qadimiy tarixiy obidalar.</p>
+    <div class="package-details">
+      <span>☀ 7 kun</span><span>✈ Aviachipta</span>
+    </div>
+    <div class="package-bottom">
+      <div><small>Bir kishiga</small><strong>$1,150</strong></div>
+      <button class="order-btn" data-country="Gretsiya">Buyurtma</button>
+    </div>
+  </div>
+</article>
+
+<!-- ISPANIYA -->
+<article class="package-card" data-country="Ispaniya">
+  <div class="package-image">
+    <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=800"
+    alt="Ispaniya Barselona" loading="lazy">
+  </div>
+  <div class="package-info">
+    <span class="location">📍 Yevropa</span>
+    <h3>🇪🇸 Ispaniya</h3>
+    <p>Barselona va Madrid shaharlari, ajoyib arxitektura, dengiz bo‘yi va ispan madaniyati.</p>
+    <div class="package-details">
+      <span>☀ 6 kun</span><span>✈ Aviachipta</span>
+    </div>
+    <div class="package-bottom">
+      <div><small>Bir kishiga</small><strong>$950</strong></div>
+      <button class="order-btn" data-country="Ispaniya">Buyurtma</button>
+    </div>
+  </div>
+</article>
+
+<!-- SINGAPUR -->
+<article class="package-card" data-country="Singapur">
+  <div class="package-image">
+    <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=800"
+    alt="Singapur Marina Bay" loading="lazy">
+  </div>
+  <div class="package-info">
+    <span class="location">📍 Janubi-sharqiy Osiyo</span>
+    <h3>🇸🇬 Singapur</h3>
+    <p>Marina Bay Sands, Gardens by the Bay, zamonaviy binolar va ajoyib tungi manzaralar.</p>
+    <div class="package-details">
+      <span>☀ 5 kun</span><span>✈ Aviachipta</span>
+    </div>
+    <div class="package-bottom">
+      <div><small>Bir kishiga</small><strong>$1,300</strong></div>
+      <button class="order-btn" data-country="Singapur">Buyurtma</button>
+    </div>
+  </div>
+</article>
+
+<!-- AVSTRIYA -->
+<article class="package-card" data-country="Avstriya">
+  <div class="package-image">
+    <img src="https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=800"
+    alt="Avstriya tog‘lari" loading="lazy">
+  </div>
+  <div class="package-info">
+    <span class="location">📍 Yevropa</span>
+    <h3>🇦🇹 Avstriya</h3>
+    <p>Vena shahri, Zalsburg, Alp tog‘lari, ko‘llar va ajoyib tabiat manzaralaridan bahramand bo‘ling.</p>
+    <div class="package-details">
+      <span>☀ 7 kun</span><span>✈ Aviachipta</span>
+    </div>
+    <div class="package-bottom">
+      <div><small>Bir kishiga</small><strong>$1,200</strong></div>
+      <button class="order-btn" data-country="Avstriya">Buyurtma</button>
+    </div>
+  </div>
+</article>
+
+
+    
+      <article class="package-card" data-country="Maldiv">
+        <div class="package-image">
+          <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800" alt="Maldiv orollari" loading="lazy">
+          <span class="tag">TOP TANLOV</span>
+        </div>
+        <div class="package-info">
+          <span class="location">📍 Hind okeani</span>
+          <h3>Maldiv orollari</h3>
+          <p>Moviy dengiz, oq qumli plyajlar va hashamatli mehmonxonalar.</p>
+          <div class="package-details"><span>☀ 7 kun</span><span>✈ Aviachipta</span></div>
+          <div class="package-bottom">
+            <div><small>Bir kishiga</small><strong>$1,200</strong></div>
+            <button class="order-btn" data-country="Maldiv">Buyurtma</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="package-card" data-country="Bali">
+        <div class="package-image">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800" alt="Bali oroli" loading="lazy">
+          <span class="tag">TAVSIYA</span>
+        </div>
+        <div class="package-info">
+          <span class="location">📍 Indoneziya</span>
+          <h3>Bali</h3>
+          <p>Yashil tabiat, qadimiy ibodatxonalar va ajoyib sohillar.</p>
+          <div class="package-details"><span>☀ 8 kun</span><span>✈ Aviachipta</span></div>
+          <div class="package-bottom">
+            <div><small>Bir kishiga</small><strong>$950</strong></div>
+            <button class="order-btn" data-country="Bali">Buyurtma</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="package-card" data-country="Tailand">
+        <div class="package-image">
+          <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=800" alt="Tailand" loading="lazy">
+        </div>
+        <div class="package-info">
+          <span class="location">📍 Tailand</span>
+          <h3>Tailand</h3>
+          <p>Ekzotik tabiat, tropik orollar va betakror madaniyat.</p>
+          <div class="package-details"><span>☀ 7 kun</span><span>✈ Aviachipta</span></div>
+          <div class="package-bottom">
+            <div><small>Bir kishiga</small><strong>$850</strong></div>
+            <button class="order-btn" data-country="Tailand">Buyurtma</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="package-card" data-country="Turkiya">
+        <div class="package-image">
+          <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800" alt="Turkiya Istanbul" loading="lazy">
+        </div>
+        <div class="package-info">
+          <span class="location">📍 Turkiya</span>
+          <h3>Turkiya</h3>
+          <p>Istanbul, Antaliya, tarixiy joylar va dengiz bo‘yidagi dam olish.</p>
+          <div class="package-details"><span>☀ 6 kun</span><span>✈ Aviachipta</span></div>
+          <div class="package-bottom">
+            <div><small>Bir kishiga</small><strong>$650</strong></div>
+            <button class="order-btn" data-country="Turkiya">Buyurtma</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="package-card" data-country="Dubai">
+        <div class="package-image">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800" alt="Dubai shahri" loading="lazy">
+        </div>
+        <div class="package-info">
+          <span class="location">📍 BAA</span>
+          <h3>Dubai</h3>
+          <p>Hashamatli osmono‘par binolar, savdo markazlari va cho‘l safari.</p>
+          <div class="package-details"><span>☀ 5 kun</span><span>✈ Aviachipta</span></div>
+          <div class="package-bottom">
+            <div><small>Bir kishiga</small><strong>$700</strong></div>
+            <button class="order-btn" data-country="Dubai">Buyurtma</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="package-card" data-country="Misr">
+        <div class="package-image">
+          <img src="https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?w=800" alt="Misr piramidalari" loading="lazy">
+        </div>
+        <div class="package-info">
+          <span class="location">📍 Misr</span>
+          <h3>Misr</h3>
+          <p>Qadimiy piramidalar, Qizil dengiz va tarixiy obidalar.</p>
+          <div class="package-details"><span>☀ 7 kun</span><span>✈ Aviachipta</span></div>
+          <div class="package-bottom">
+            <div><small>Bir kishiga</small><strong>$750</strong></div>
+            <button class="order-btn" data-country="Misr">Buyurtma</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="package-card" data-country="Shvetsariya">
+        <div class="package-image">
+          <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800" alt="Shvetsariya tog‘lari" loading="lazy">
+        </div>
+        <div class="package-info">
+          <span class="location">📍 Shvetsariya</span>
+          <h3>Shvetsariya</h3>
+          <p>Alp tog‘lari, go‘zal ko‘llar va ajoyib tabiat manzaralari.</p>
+          <div class="package-details"><span>☀ 6 kun</span><span>✈ Aviachipta</span></div>
+          <div class="package-bottom">
+            <div><small>Bir kishiga</small><strong>$1,400</strong></div>
+            <button class="order-btn" data-country="Shvetsariya">Buyurtma</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="package-card" data-country="Italiya">
+        <div class="package-image">
+          <img src="https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?w=800" alt="Italiya Rim shahri" loading="lazy">
+        </div>
+        <div class="package-info">
+          <span class="location">📍 Italiya</span>
+          <h3>Italiya</h3>
+          <p>Rim, Venetsiya, tarixiy binolar va italyan madaniyati.</p>
+          <div class="package-details"><span>☀ 7 kun</span><span>✈ Aviachipta</span></div>
+          <div class="package-bottom">
+            <div><small>Bir kishiga</small><strong>$1,100</strong></div>
+            <button class="order-btn" data-country="Italiya">Buyurtma</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="price-note">* Narxlar namuna sifatida keltirilgan, haqiqiy bron narxlari emas.</p>
+  </section>
+
+  <!-- ABOUT -->
+
+  
+  <section class="about section" id="about">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1000" alt="Sayohat va dunyo">
+    </div>
+    <div class="about-content">
+      <span class="eyebrow">BIZ HAQIMIZDA</span>
+      <h2>Sayohatingizni biz bilan boshlang!</h2>
+      <p>AVIA TRAVEL — dunyoning turli burchaklariga sayohat qilishni osonlashtiruvchi sayohat platformasi.</p>
+      <div class="stats">
+        <div><strong>8+</strong><span>Davlat</span></div>
+        <div><strong>100%</strong><span>Qulay xizmat</span></div>
+        <div><strong>24/7</strong><span>Aloqa</span></div>
+      </div>
+      <a href="#packages" class="primary-btn">Sayohatni tanlash</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="section-heading">
+      <span class="eyebrow">BIZ BILAN BOG‘LANING</span>
+      <h2>Savollaringiz bormi?</h2>
+      <p>Biz bilan bog‘laning, sizga yordam beramiz.</p>
+    </div>
+    <div class="contact-info">
+      <div>📞 Telefon: +998 90 123 45 67</div>
+      <div>✉ Email: info@aviatravel.uz</div>
+      <div>🌍 O‘zbekiston</div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <a href="#" class="logo">✈ AVIA<span>TRAVEL</span></a>
+  <p>© 2026 AVIA TRAVEL. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<!-- REGISTER MODAL -->
+<div class="modal" id="registerModal">
+  <div class="modal-content">
+    <button class="close-modal" data-close="registerModal">×</button>
+    <h2>Ro‘yxatdan o‘tish</h2>
+    <p>AVIA TRAVEL xizmatlaridan foydalaning.</p>
+    <form id="registerForm">
+      <input type="text" id="regName" placeholder="Ism va familiyangiz" required>
+      <input type="email" id="regEmail" placeholder="Email manzilingiz" required>
+      <input type="tel" id="regPhone" placeholder="Telefon raqamingiz" required>
+      <input type="password" id="regPassword" placeholder="Parol (kamida 6 belgi)" minlength="6" required>
+      <button type="submit" class="primary-btn full-btn">Ro‘yxatdan o‘tish</button>
+    </form>
+  </div>
+</div>
+
+<!-- ORDER MODAL -->
+<div class="modal" id="orderModal">
+  <div class="modal-content">
+    <button class="close-modal" data-close="orderModal">×</button>
+    <h2>Sayohatga buyurtma</h2>
+    <p>Ma’lumotlaringizni kiriting.</p>
+    <form id="orderForm">
+      <label>Tanlangan davlat</label>
+      <input type="text" id="orderCountry" readonly required>
+      <input type="text" id="orderName" placeholder="Ism va familiyangiz" required>
+      <input type="tel" id="orderPhone" placeholder="Telefon raqamingiz" required>
+      <label>Sayohat sanasi</label>
+      <input type="date" id="orderDate" required>
+      <label>Sayohatchilar soni</label>
+      <select id="orderPeople">
+        <option value="1">1 kishi</option>
+        <option value="2">2 kishi</option>
+        <option value="3">3 kishi</option>
+        <option value="4">4 kishi</option>
+        <option value="5">5 kishi</option>
+      </select>
+      <button type="submit" class="primary-btn full-btn">Buyurtmani yuborish</button>
+    </form>
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
